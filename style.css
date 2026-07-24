@@ -1,0 +1,404 @@
+*{
+    margin: 0;
+    font-family:arial;
+    box-sizing: border-box;
+}
+
+.navbar{
+    height: 60px;
+    
+    background-color: #0F1111;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+     
+}
+.navlogo{
+     height: 50px;
+     width: 100px;
+     
+    
+}
+.logo{
+    background-image: url("amazon logo.png");
+    height: 35px;
+    width: 95px;
+    display:flex;
+    align-items: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+     border: 2px solid transparent; 
+
+}
+.border{
+    border: 1px solid transparent;
+}
+.border:hover{
+    border: 1px solid white; 
+    border-radius: 1px;
+    
+}
+/**
+ BOX2 ADDRESS
+ */
+ 
+.address1{
+    color:#cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+.address2{
+    font-size: 1rem;
+    font-weight: bold;
+    margin-left: 3px;
+}
+.icon{
+   
+    display: flex;
+    align-items:center;
+}
+
+/**
+ BOX3 SEARCH
+ */
+.nav-search{
+    
+    height: 40px;
+    width:442.52px;
+    display: flex;
+   
+    
+}
+.search-select{
+    width:51.33px;
+    background-color: #E6E6E6;
+   border-radius: 3px 0px 0px 3px;
+   border:none;
+}
+.search-input{
+    width: 344.19px;
+    border:none;
+}
+.search-icon{
+    width: 45px;
+    border:none;
+    border-radius: 0px 3px 3px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd69;
+    color: #0F1111;
+}
+.nav-search:hover{
+    border: 2px solid orange;
+}
+
+/**
+ BOX4 SIGN IN
+ */
+ 
+ span{
+    font-size: 0.7rem;
+ }
+ .nav-sec{
+    font-size: 0.85rem;
+    font-weight: 700;
+ }
+/**
+BOX5 RETURNS same style applied as BOX4  
+*/
+/**BOX6*/
+.nav-cart i{
+    font-size: 28px;
+}
+.nav-cart{
+    font-size: size 0.85em ;
+    font-weight: 700;
+}
+/**
+NAV PANEL
+*/
+.nav-panel{
+    background-color: #222f3d;
+    color: #FFFFFF;
+    height: 39px;
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+   font-size: 0.85rem;
+   
+}
+.panel-options p{
+    display: inline;
+    margin-left: 10px;
+    
+}
+.panel-options{
+    font-size: 0.85rem;
+    width: 70%;
+    
+
+}
+/**HERO SECTION*/
+.hero-section{
+    height: 350px; 
+    background-image: url("ist pic.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.hero-msg {
+   
+    background-color: #F5F6F6;
+    font-size: 0.85rem;
+    color: #0F1111;
+    height: 40px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+
+}
+.hero-msg a{
+    color: #216281;
+}
+
+/** SHOPPING SECTION */
+.shop-section{
+    display: flex;
+   flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #ded1e6;
+   
+   
+}
+.box{
+  height: 400px;
+  width:23%;
+  background-color: #FFFFFF;  
+  margin-top: 17px; 
+  padding: 20px 0px 15px; 
+}
+.box-img{
+    height: 300px;   
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+   
+   
+}
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box-content p {
+    font-size: 13px;
+    color:#2162A1;
+    font-weight: 500;
+}
+.box-content h2{
+    font-size: 21px;
+    
+}
+/**4 images boxes*/
+.fashion-items{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+}
+
+.item{
+    width:48%;
+    margin-bottom:15px;
+}
+
+.item img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+}
+
+.item p{
+    font-size: 13px;
+    margin-top:5px;
+    color:black;
+}
+
+.box-content a{
+    font-size: 13px;
+    text-decoration:none;
+    color:#2162A1;}
+
+/**box6 style*/
+.Newarrivals{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.big-img img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.big-img p{
+    color: #0F1111;
+    margin-top:5px;
+    margin-bottom:15px;
+}
+
+/* Flex Container */
+.small-img{
+    display:flex;
+    justify-content:space-between; 
+    
+}
+
+/* Each Small Item */
+.box6item{
+    width:32%;
+    
+}
+
+.box6item img{
+    width:100%;
+    height:70px;
+    object-fit:cover;
+}
+
+.box6item p{
+    font-size:13px;
+    margin-top:5px;
+    color: #0F1111;
+}
+
+.box6-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box6-content h2{
+    font-size: 21px;
+    
+}
+.box6-content a{
+    
+    font-size: 13px;
+    color: #2162A1;
+    text-decoration: none;
+}
+
+
+/**sign in panel*/
+
+.signin-section{
+    height: 180px;
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signin-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.signin-box h2{
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.signin-box button{
+    width: 230px;
+    height: 35px;
+    border: none;
+    border-radius: 20px;
+    background-color: #FFD814;
+    cursor: pointer;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.signin-box button:hover{
+    background-color: #f7ca00;
+}
+
+.signin-box p{
+    font-size: 13px;
+}
+
+.signin-box a{
+    color: #007185;
+    text-decoration: none;
+}
+
+.signin-box a:hover{
+    text-decoration: underline;
+}
+
+/**FOOTER*/
+
+.footerbacktotop{
+    height: 49px;
+    width: 100%;
+    background-color: #37475A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footerbacktotop p{
+    color: white;
+    font-size: 13px;
+}
+
+.informationfooter{
+    height: 350px;
+    background-color: #333333;
+    display: flex;
+    padding-top: 49px;
+}
+
+/**2nd footer panel*/
+
+
+.foot-panel2{
+    background-color: #232F3E;
+    color: white;
+    height: 320px;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+}
+
+ul{
+    margin-top: 40px;
+}
+
+ul p{
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+ul a{
+    display: block;
+    font-size: 14px;
+    color: #DDDDDD;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+ul a:hover{
+    text-decoration: underline;
+}
+
